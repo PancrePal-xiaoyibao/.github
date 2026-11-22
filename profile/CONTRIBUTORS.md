@@ -1,6 +1,6 @@
 # PancrePal-xiaoyibao, opencare-skillhub 贡献者名单 / Contributors
 
-> 自动生成于 2026-11-15T10:59:45.780Z
+> 自动生成于 2026-11-22T11:35:43.230Z
 > 覆盖组织 / Orgs: **PancrePal-xiaoyibao, opencare-skillhub**
 > 仓库总数 / Repos: **116** (116 public)
 > 贡献者 / Contributors: **89**
@@ -13,7 +13,7 @@
 | 1 | [vastsa](https://github.com/vastsa) | 3442 | 3442 | 743358 | 254879 | 488479 | 0 | 0 | 1 | — | PancrePal-xiaoyibao | 2026-07-19 | 2026-09-27 |
 | 2 | [samqin123](https://github.com/samqin123) | 1558 | 1164 | 1920866 | 266036 | 1654830 | 128 | 5 | 88 | — | PancrePal-xiaoyibao, opencare-skillhub | 2024-05-05 | 2026-11-08 |
 | 3 | [liueic](https://github.com/liueic) | 256 | 226 | 202651 | 55360 | 147291 | 10 | 0 | 16 | — | PancrePal-xiaoyibao | 2025-06-29 | 2026-07-05 |
-| 4 | [hhx465453939](https://github.com/hhx465453939) | 220 | 169 | 1557968 | 31026 | 1526942 | 17 | 0 | 24 | — | PancrePal-xiaoyibao, opencare-skillhub | 2025-08-24 | 2026-10-18 |
+| 4 | [hhx465453939](https://github.com/hhx465453939) | 221 | 170 | 1850396 | 31033 | 1819363 | 17 | 0 | 24 | — | PancrePal-xiaoyibao, opencare-skillhub | 2025-08-24 | 2026-11-15 |
 | 5 | [NanSsye](https://github.com/NanSsye) | 171 | 171 | 688455 | 270055 | 418400 | 0 | 0 | 1 | — | PancrePal-xiaoyibao | 2025-04-06 | 2025-05-04 |
 | 6 | [safishamsi](https://github.com/safishamsi) | 138 | 138 | 48466 | 9611 | 38855 | 0 | 0 | 1 | — | PancrePal-xiaoyibao | 2026-03-29 | 2026-04-12 |
 | 7 | [Tioit-Wang](https://github.com/Tioit-Wang) | 103 | 103 | 84541 | 8915 | 75626 | 0 | 0 | 1 | — | PancrePal-xiaoyibao | 2026-07-26 | 2026-09-27 |
