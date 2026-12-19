@@ -268,6 +268,9 @@
 2026年11月：社区实现第一次作为独立组织参加亚洲医学论坛，为病友发声。
 https://github.com/PancrePal-xiaoyibao/PancrePal-xiaoyibao/issues/96
 
+> | **2026-11  小胰宝受邀作为独立社区，协办COSCON2026 HEALTHCARE分论坛，同期发布github首个和最大规模的DSH-HARNESS工作台开源项目** <br>
+> | **2026-9   小胰宝受邀第三次参加“外滩大会”，并分享“社区 x 社区”的主旨演讲** <br>
+> | **2026-8   小胰宝完成首次社区黑客松，收到40+项目，获奖项目4个，服务罕见病和肿瘤患者** <br>
 > | **2026-4   YIXI x 通义实验室，介绍小胰宝公益社区项目** <br>
 
 <img width="400" alt="image" src="https://picgo-1302991947.cos.ap-guangzhou.myqcloud.com/images/935c9ece163ef194b17c0c4516380375.jpg" />  
