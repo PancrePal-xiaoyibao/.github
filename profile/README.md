@@ -264,6 +264,10 @@
 ---
 
 **我们的最近动态** <br>
+
+2026年11月：社区实现第一次作为独立组织参加亚洲医学论坛，为病友发声。
+https://github.com/PancrePal-xiaoyibao/PancrePal-xiaoyibao/issues/96
+
 > | **2026-4   YIXI x 通义实验室，介绍小胰宝公益社区项目** <br>
 
 <img width="400" alt="image" src="https://picgo-1302991947.cos.ap-guangzhou.myqcloud.com/images/935c9ece163ef194b17c0c4516380375.jpg" />  
